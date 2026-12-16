@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEK DULU! – Website Edukasi Literasi Digital dan Pencegahan Berita Hoaks</title>
+
+  <!-- Font modern dari Google Fonts (akan memakai font sistem jika offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Menghubungkan file CSS eksternal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGASI UTAMA (HEADER)
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <!-- Logo & Nama Website -->
+      <a href="#beranda" class="logo" aria-label="Beranda CEK DULU!">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#1D4ED8" />
+            <path
+              d="M18 7L27 10.6V17.4C27 22.8 23.16 27.68 18 29C12.84 27.68 9 22.8 9 17.4V10.6L18 7Z"
+              fill="#FFFFFF"
+              fill-opacity="0.18"
+              stroke="#FFFFFF"
+              stroke-width="2"
+            />
+            <path
+              d="M14.2 18.2L16.8 20.8L22.2 15.2"
+              stroke="#FACC15"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="logo-text">CEK <span>DULU!</span></span>
+      </a>
+
+      <!-- Tombol Menu Mobile (Hamburger) -->
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Daftar Link Navigasi -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#kenali-hoaks" class="nav-link">Kenali Hoaks</a>
+        <a href="#tips-aman" class="nav-link">Tips Aman</a>
+        <a href="#kuis-mini" class="nav-link nav-cta">Kuis Mini</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         BAGIAN 1: BERANDA
+         ========================================================= -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <!-- Teks Utama Beranda -->
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Edukasi Literasi Digital &amp; Anti Hoaks
+          </div>
+
+          <h1>Jangan Langsung Percaya, Yuk <span>CEK DULU</span> Sebelum Sebar!</h1>
+
+          <p class="hero-desc">
+            Di era informasi serba cepat, berita bohong dan penipuan online mudah sekali menyebar.
+            <strong>Literasi digital</strong> membantu kita menyaring informasi dengan cerdas,
+            melindungi data pribadi, serta menggunakan internet secara aman dan bijak.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#kenali-hoaks" class="btn btn-primary">
+              Mulai Belajar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12H19M19 12L13 6M19 12L13 18"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#kuis-mini" class="btn btn-secondary">Ikuti Kuis Mini</a>
+          </div>
+
+          <!-- Ringkasan Fitur Belajar -->
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>4 Materi</strong>
+              <span>Panduan Praktis</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <strong>3 Contoh</strong>
+              <span>Studi Kasus Hoaks</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <strong>5 Soal</strong>
+              <span>Kuis Interaktif</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ilustrasi Edukasi Digital (Inline SVG) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="illustration-card">
+            <svg viewBox="0 0 420 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Latar dekoratif -->
+              <circle cx="215" cy="180" r="142" fill="#DBEAFE" />
+              <circle cx="330" cy="76" r="24" fill="#FEF08A" />
+              <circle cx="82" cy="285" r="16" fill="#FACC15" />
+
+              <!-- Kartu Layar / Ponsel -->
+              <rect x="110" y="45" width="200" height="270" rx="24" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="4" />
+              <rect x="175" y="60" width="70" height="8" rx="4" fill="#CBD5E1" />
+
+              <!-- Konten Berita di Layar -->
+              <rect x="132" y="88" width="156" height="44" rx="10" fill="#EFF6FF" />
+              <rect x="144" y="100" width="90" height="8" rx="4" fill="#1D4ED8" />
+              <rect x="144" y="114" width="124" height="6" rx="3" fill="#93C5FD" />
+
+              <rect x="132" y="146" width="156" height="10" rx="5" fill="#E2E8F0" />
+              <rect x="132" y="166" width="130" height="10" rx="5" fill="#E2E8F0" />
+              <rect x="132" y="186" width="144" height="10" rx="5" fill="#E2E8F0" />
+
+              <!-- Label Fakta Terverifikasi -->
+              <rect x="132" y="216" width="156" height="48" rx="12" fill="#FEF9C3" stroke="#FACC15" stroke-width="2" />
+              <circle cx="158" cy="240" r="13" fill="#1D4ED8" />
+              <path
+                d="M152.5 240L156.5 244L164 236"
+                stroke="#FFFFFF"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect x="180" y="232" width="90" height="7" rx="3.5" fill="#1E3A8A" />
+              <rect x="180" y="244" width="62" height="6" rx="3" fill="#64748B" />
+
+              <!-- Kaca Pembesar Verifikasi -->
+              <circle cx="305" cy="248" r="44" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="5" />
+              <circle cx="305" cy="248" r="32" fill="#EFF6FF" />
+              <path
+                d="M293 248L301 256L318 239"
+                stroke="#1D4ED8"
+                stroke-width="5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M337 280L366 309"
+                stroke="#F59E0B"
+                stroke-width="10"
+                stroke-linecap="round"
+              />
+
+              <!-- Ikon Perisai Mengambang -->
+              <rect x="46" y="110" width="76" height="76" rx="18" fill="#1D4ED8" />
+              <path
+                d="M84 128L102 135.2V148.8C102 159.6 94.32 169.36 84 172C73.68 169.36 66 159.6 66 148.8V135.2L84 128Z"
+                fill="#FACC15"
+              />
+              <path
+                d="M78 149L82.5 153.5L91 144.5"
+                stroke="#1E3A8A"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 2: KENALI HOAKS
+         ========================================================= -->
+    <section id="kenali-hoaks" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Bagian 1 • Pahami Informasi</span>
+          <h2>Kenali Berita Hoaks</h2>
+          <p>
+            Sebelum membagikan berita ke keluarga atau teman, kenali dulu apa itu hoaks,
+            ciri-cirinya, contohnya, serta cara memverifikasi kebenarannya.
+          </p>
+        </div>
+
+        <!-- 2.1 Pengertian Berita Hoaks -->
+        <div class="definition-box">
+          <div class="definition-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 9V13M12 17H12.01M10.29 3.86L1.82 18A2 2 0 0 0 3.53 21H20.47A2 2 0 0 0 22.18 18L13.71 3.86A2 2 0 0 0 10.29 3.86Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <h3>Apa Itu Berita Hoaks?</h3>
+            <p>
+              <strong>Berita hoaks</strong> adalah informasi palsu, tidak akurat, atau sengaja
+              dimanipulasi agar terlihat seperti fakta. Hoaks dibuat untuk menipu pembaca,
+              memancing emosi (takut atau marah), mencari keuntungan klik, hingga memecah belah
+              masyarakat.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2.2 Ciri-Ciri Berita Hoaks -->
+        <div class="subsection">
+          <h3 class="subsection-title">Ciri-Ciri Berita Hoaks</h3>
+          <div class="card-grid card-grid-3">
+            <article class="info-card">
+              <div class="card-icon icon-yellow" aria-hidden="true">!</div>
+              <h4>Judul Bombastis &amp; Provokatif</h4>
+              <p>
+                Menggunakan huruf kapital berlebihan, banyak tanda seru, dan kalimat sensasional
+                untuk memancing rasa panik atau marah.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon icon-blue" aria-hidden="true">?</div>
+              <h4>Sumber Tidak Jelas</h4>
+              <p>
+                Tidak mencantumkan nama penulis, narasumber resmi, atau berasal dari situs yang
+                alamat domainnya mencurigakan.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon icon-yellow" aria-hidden="true">&#8635;</div>
+              <h4>Memaksa Segera Disebarkan</h4>
+              <p>
+                Sering ditutup dengan ajakan seperti <em>"Sebarkan ke 10 grup sebelum dihapus!"</em>
+                agar pembaca menyebarkannya tanpa berpikir panjang.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon icon-blue" aria-hidden="true">&#128247;</div>
+              <h4>Foto atau Video Daur Ulang</h4>
+              <p>
+                Memakai foto atau video peristiwa lama dari tempat lain lalu diklaim seolah-olah
+                baru saja terjadi hari ini.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon icon-yellow" aria-hidden="true">&#128197;</div>
+              <h4>Waktu &amp; Lokasi Kabur</h4>
+              <p>
+                Tidak menyebutkan tanggal dan lokasi yang spesifik, hanya memakai kata umum seperti
+                <em>"kemarin"</em> atau <em>"katanya di daerah sana"</em>.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="card-icon icon-blue" aria-hidden="true">&#9878;</div>
+              <h4>Hanya Satu Sudut Pandang</h4>
+              <p>
+                Tidak berimbang, tidak ada konfirmasi dari pihak berwenang, dan hanya mengandalkan
+                opini atau pesan berantai.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 2.3 Contoh Berita Hoaks (Interaktif: Buka Fakta) -->
+        <div class="subsection">
+          <h3 class="subsection-title">Contoh Berita Hoaks yang Sering Beredar</h3>
+          <p class="subsection-desc">
+            Klik tombol <strong>Lihat Fakta Sebenarnya</strong> pada setiap kartu untuk melihat
+            penjelasannya.
+          </p>
+
+          <div class="card-grid card-grid-3">
+            <!-- Contoh 1 -->
+            <article class="hoax-card">
+              <span class="hoax-badge">Contoh Hoaks #1</span>
+              <h4>"Link Resmi Bantuan Kuota &amp; Bansos Rp2 Juta, Daftar Sekarang!"</h4>
+              <p class="hoax-quote">
+                Beredar pesan WhatsApp berisi tautan <code>bit.ly/bansos-resmi2026</code> yang
+                meminta pengisian nama, nomor HP, hingga kode OTP.
+              </p>
+              <button class="btn-toggle-fact" type="button">Lihat Fakta Sebenarnya</button>
+              <div class="fact-reveal" hidden>
+                <strong>Fakta:</strong> Pemerintah tidak pernah membagikan bantuan melalui tautan
+                acak atau meminta kode OTP. Ini adalah modus penipuan (<em>phishing</em>) untuk
+                mencuri data dan mengambil alih akun.
+              </div>
+            </article>
+
+            <!-- Contoh 2 -->
+            <article class="hoax-card">
+              <span class="hoax-badge">Contoh Hoaks #2</span>
+              <h4>"Minum Air Es Setelah Makan Menyebabkan Pembekuan Lemak Mematikan"</h4>
+              <p class="hoax-quote">
+                Pesan berantai mengatasnamakan "dokter ahli" tanpa nama dan institusi jelas,
+                menyebut air dingin langsung memicu serangan jantung.
+              </p>
+              <button class="btn-toggle-fact" type="button">Lihat Fakta Sebenarnya</button>
+              <div class="fact-reveal" hidden>
+                <strong>Fakta:</strong> Tubuh manusia otomatis menyesuaikan suhu air yang diminum.
+                Informasi kesehatan valid harus bersumber dari dokter resmi, Kemenkes, atau jurnal
+                medis tepercaya.
+              </div>
+            </article>
+
+            <!-- Contoh 3 -->
+            <article class="hoax-card">
+              <span class="hoax-badge">Contoh Hoaks #3</span>
+              <h4>"Video Banjir Besar Hari Ini di Pusat Kota!"</h4>
+              <p class="hoax-quote">
+                Unggahan video singkat di media sosial dengan narasi panik, padahal tidak ada
+                pemberitaan di media lokal maupun laporan BPBD setempat.
+              </p>
+              <button class="btn-toggle-fact" type="button">Lihat Fakta Sebenarnya</button>
+              <div class="fact-reveal" hidden>
+                <strong>Fakta:</strong> Setelah diperiksa lewat pencarian gambar terbalik, video
+                tersebut ternyata rekaman banjir tahun 2021 di negara lain yang diunggah ulang.
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 2.4 Cara Memeriksa Kebenaran Informasi -->
+        <div class="subsection">
+          <h3 class="subsection-title">4 Langkah Cek Kebenaran Informasi</h3>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-number">01</span>
+              <h4>Periksa Sumber Berita</h4>
+              <p>
+                Pastikan berita berasal dari media massa kredibel yang terdaftar di Dewan Pers atau
+                akun resmi instansi pemerintah.
+              </p>
+            </div>
+            <div class="step-card">
+              <span class="step-number">02</span>
+              <h4>Baca Secara Utuh</h4>
+              <p>
+                Jangan hanya membaca judul. Baca isi berita hingga tuntas, cek tanggal terbit, dan
+                perhatikan apakah isi sesuai dengan judulnya.
+              </p>
+            </div>
+            <div class="step-card">
+              <span class="step-number">03</span>
+              <h4>Cek Foto &amp; Video Asli</h4>
+              <p>
+                Gunakan fitur pencarian gambar terbalik (seperti Google Lens) untuk memastikan foto
+                bukan hasil editan atau kejadian lama.
+              </p>
+            </div>
+            <div class="step-card">
+              <span class="step-number">04</span>
+              <h4>Gunakan Kanal Cek Fakta</h4>
+              <p>
+                Bandingkan dengan media lain atau periksa di situs pemeriksa fakta seperti
+                <strong>cekfakta.com</strong> dan <strong>turnbackhoax.id</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 3: TIPS AMAN DI INTERNET
+         ========================================================= -->
+    <section id="tips-aman" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Bagian 2 • Keamanan &amp; Etika</span>
+          <h2>Tips Aman di Internet</h2>
+          <p>
+            Selain cermat menyaring berita, kita juga perlu melindungi diri dari kejahatan siber
+            dan menjaga perilaku positif di ruang digital.
+          </p>
+        </div>
+
+        <div class="tips-grid">
+          <!-- 3.1 Menghindari Penipuan Online -->
+          <article class="tip-card">
+            <div class="tip-header">
+              <div class="tip-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2L4 5V11C4 16.55 7.4 21.74 12 23C16.6 21.74 20 16.55 20 11V5L12 2Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12L11 14L15 10"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Menghindari Penipuan Online</h3>
+            </div>
+            <ul class="tip-list">
+              <li>Jangan klik tautan mencurigakan dari nomor tak dikenal (phishing).</li>
+              <li>Jangan pernah mengunduh file berformat <code>.apk</code> dari pesan WhatsApp.</li>
+              <li>Waspadai penawaran hadiah undian atau harga barang yang terlalu murah.</li>
+              <li>Selalu periksa keaslian toko online dan ulasan pembeli sebelum transfer.</li>
+            </ul>
+          </article>
+
+          <!-- 3.2 Menjaga Data Pribadi -->
+          <article class="tip-card">
+            <div class="tip-header">
+              <div class="tip-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="5"
+                    y="11"
+                    width="14"
+                    height="10"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M8 11V7A4 4 0 0 1 16 7V11"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Menjaga Data Pribadi</h3>
+            </div>
+            <ul class="tip-list">
+              <li>Rahasiakan kode OTP, PIN, kata sandi, dan nomor kartu ATM dari siapa pun.</li>
+              <li>Hindari mengunggah foto KTP, SIM, tiket perjalanan, atau alamat rumah.</li>
+              <li>Gunakan kata sandi yang kuat, unik, dan berbeda untuk setiap akun penting.</li>
+              <li>Aktifkan verifikasi dua langkah (<em>Two-Factor Authentication</em>).</li>
+            </ul>
+          </article>
+
+          <!-- 3.3 Etika Menggunakan Media Sosial -->
+          <article class="tip-card">
+            <div class="tip-header">
+              <div class="tip-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M21 15A2 2 0 0 1 19 17H7L3 21V5A2 2 0 0 1 5 3H19A2 2 0 0 1 21 5V15Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Etika Menggunakan Media Sosial</h3>
+            </div>
+            <ul class="tip-list">
+              <li>Terapkan prinsip <strong>Saring Sebelum Sharing</strong> di setiap unggahan.</li>
+              <li>Hindari komentar kasar, ujaran kebencian, dan perundungan (<em>cyberbullying</em>).</li>
+              <li>Hargai privasi orang lain dengan meminta izin sebelum memposting foto mereka.</li>
+              <li>Sertakan sumber atau kredit jika membagikan karya milik orang lain.</li>
+            </ul>
+          </article>
+
+          <!-- 3.4 Menggunakan Internet Secara Bijak -->
+          <article class="tip-card">
+            <div class="tip-header">
+              <div class="tip-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="M12 7V12L15 14"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Menggunakan Internet Secara Bijak</h3>
+            </div>
+            <ul class="tip-list">
+              <li>Atur waktu layar (<em>screen time</em>) agar seimbang dengan aktivitas nyata.</li>
+              <li>Manfaatkan internet untuk belajar, berkarya, dan mencari peluang positif.</li>
+              <li>Berpikir kritis dan tidak mudah terpancing emosi oleh konten viral.</li>
+              <li>Ingat bahwa jejak digital bersifat permanen dan dapat memengaruhi masa depan.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 4: KUIS MINI LITERASI DIGITAL
+         ========================================================= -->
+    <section id="kuis-mini" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Bagian 3 • Uji Pemahaman</span>
+          <h2>Kuis Mini Literasi Digital</h2>
+          <p>
+            Jawab 5 pertanyaan pilihan ganda berikut untuk menguji seberapa siap kamu mengenali
+            hoaks dan menjaga keamanan di internet!
+          </p>
+        </div>
+
+        <!-- Kotak Utama Kuis -->
+        <div class="quiz-box" id="quizBox">
+          <!-- Tampilan Pertanyaan -->
+          <div id="quizScreen">
+            <div class="quiz-top">
+              <span class="quiz-progress-text" id="questionCounter">Pertanyaan 1 dari 5</span>
+              <span class="quiz-score-badge">5 Soal Pilihan Ganda</span>
+            </div>
+
+            <!-- Bar Progres -->
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progressBar"></div>
+            </div>
+
+            <!-- Teks Pertanyaan -->
+            <h3 class="quiz-question" id="questionText">Memuat pertanyaan...</h3>
+
+            <!-- Daftar Pilihan Jawaban -->
+            <div class="quiz-options" id="optionsContainer"></div>
+
+            <!-- Pesan Peringatan Jika Belum Memilih Jawaban -->
+            <p class="quiz-warning" id="quizWarning" hidden>
+              Silakan pilih salah satu jawaban terlebih dahulu.
+            </p>
+
+            <!-- Tombol Lanjut -->
+            <div class="quiz-actions">
+              <button type="button" class="btn btn-primary" id="nextBtn">
+                Pertanyaan Selanjutnya
+              </button>
+            </div>
+          </div>
+
+          <!-- Tampilan Hasil Skor Kuis (Muncul Setelah Soal Ke-5 Selesai) -->
+          <div id="resultScreen" class="result-screen" hidden>
+            <div class="result-badge" id="resultEmoji">🏆</div>
+            <h3 id="resultTitle">Kuis Selesai!</h3>
+            <p class="result-score">
+              Skor Kamu: <strong id="finalScore">0</strong> / 100
+            </p>
+            <p class="result-summary" id="resultSummary"></p>
+
+            <!-- Pembahasan Singkat Jawaban -->
+            <div class="review-list" id="reviewList"></div>
+
+            <div class="quiz-actions center">
+              <button type="button" class="btn btn-primary" id="restartBtn">Ulangi Kuis</button>
+              <a href="#beranda" class="btn btn-secondary">Kembali ke Beranda</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <div class="footer-brand">CEK <span>DULU!</span></div>
+        <p class="footer-desc">
+          Website Edukasi Literasi Digital dan Pencegahan Berita Hoaks. Dibuat untuk membantu
+          masyarakat menjadi pengguna internet yang cerdas, aman, dan bijak.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#kenali-hoaks">Kenali Hoaks</a>
+        <a href="#tips-aman">Tips Aman</a>
+        <a href="#kuis-mini">Kuis Mini</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 CEK DULU! • Tugas UAS Mata Kuliah Literasi Digital</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menghubungkan file JavaScript eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
